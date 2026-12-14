@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/SagunPatro/leetcode_probs/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/SagunPatro/leetcode_probs/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/SagunPatro/leetcode_probs/tree/master/0078-subsets) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/SagunPatro/leetcode_probs/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0130-surrounded-regions](https://github.com/SagunPatro/leetcode_probs/tree/master/0130-surrounded-regions) |
 | [0198-house-robber](https://github.com/SagunPatro/leetcode_probs/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/SagunPatro/leetcode_probs/tree/master/0200-number-of-islands) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/SagunPatro/leetcode_probs/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/SagunPatro/leetcode_probs/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1631-path-with-minimum-effort](https://github.com/SagunPatro/leetcode_probs/tree/master/1631-path-with-minimum-effort) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SagunPatro/leetcode_probs/tree/master/2089-find-target-indices-after-sorting-array) |
